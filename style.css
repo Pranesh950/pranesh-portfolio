@@ -285,6 +285,35 @@ button { font-family: inherit; }
 .work-item:hover .row-arrow { opacity: 1; transform: translate(2px, -2px); }
 .writing-item:hover .row-arrow { opacity: 1; transform: translateX(3px); }
 
+/* Work groups */
+.group { margin-top: 26px; }
+.section-head + .group { margin-top: 0; }
+.group-head {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+}
+.info-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--color-separator-border);
+}
+.info-name {
+  flex-shrink: 0;
+  min-width: 98px;
+  font-size: 0.93rem;
+  font-weight: 500;
+}
+.info-desc {
+  flex: 1;
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
 /* ---------- Activity graph ---------- */
 .gh-chart-wrap {
   padding: 18px;
